@@ -12,7 +12,3 @@ sudo launchctl unload /Library/LaunchDaemons/network.mysterium.myst_supervisor.p
 ```
 sudo rm /Library/LaunchDaemons/network.mysterium.myst_supervisor.plist
 ```
-4. Remove working dirs (identities, configs, logs)
-```
-sudo rm -rf /var/root/.mysterium ~/.mysterium
-```
